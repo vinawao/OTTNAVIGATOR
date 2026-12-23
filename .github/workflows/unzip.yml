@@ -1,4 +1,4 @@
-name: Ekstrak File ZIP Otomatis
+name: Ekstrak File ZIP Otomatis 
 on:
   push:
     paths:

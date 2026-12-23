@@ -1,0 +1,31 @@
+name: Ekstrak File ZIP Otomatis
+on:
+  push:
+    paths:
+      - '**.zip'
+
+permissions:
+  contents: write
+
+jobs:
+  unzip:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Ekstrak semua file ZIP
+        run: |
+          for f in *.zip; do
+            [ -e "$f" ] || continue
+            unzip -o "$f"
+            rm "$f"
+          done
+
+      - name: Simpan hasil ekstraksi ke repo
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@https://github.com"
+          git add .
+          git commit -m "Ekstrak file ZIP otomatis" || exit 0
+          git push

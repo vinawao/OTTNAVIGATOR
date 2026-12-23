@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+<style name="FontStyle.Giant" parent="@style/FontStyle"><item name="font_huge">42.0sp</item><item name="font_large">31.0sp</item><item name="font_normal">28.0sp</item><item name="font_small">24.0sp</item><item name="font_tiny">23.0sp</item><item name="font_very_tiny">22.0sp</item></style>
+<style name="FontStyle.Huge" parent="@style/FontStyle"><item name="font_huge">34.0sp</item><item name="font_large">26.0sp</item><item name="font_normal">23.0sp</item><item name="font_small">20.0sp</item><item name="font_tiny">19.0sp</item><item name="font_very_tiny">18.0sp</item></style>
+<style name="FontStyle.Large" parent="@style/FontStyle"><item name="font_huge">31.0sp</item><item name="font_large">23.0sp</item><item name="font_normal">21.0sp</item><item name="font_small">18.0sp</item><item name="font_tiny">17.0sp</item><item name="font_very_tiny">16.0sp</item></style>
+<style name="FontStyle.Normal" parent="@style/FontStyle"><item name="font_huge">27.0sp</item><item name="font_large">20.0sp</item><item name="font_normal">18.0sp</item><item name="font_small">16.0sp</item><item name="font_tiny">15.0sp</item><item name="font_very_tiny">14.0sp</item></style>
+<style name="FontStyle.Small" parent="@style/FontStyle"><item name="font_huge">24.0sp</item><item name="font_large">18.0sp</item><item name="font_normal">16.0sp</item><item name="font_small">14.0sp</item><item name="font_tiny">13.0sp</item><item name="font_very_tiny">12.0sp</item></style>
+</resources>

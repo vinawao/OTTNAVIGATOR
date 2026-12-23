@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="fill_parent" android:layout_height="wrap_content">
+	<View android:background="?bg_dark" android:layout_width="fill_parent" android:layout_height="1.0px" android:alpha="0.5" />
+	<FrameLayout android:paddingLeft="4.0dip" android:paddingRight="4.0dip" android:layout_width="@dimen/tv_guide_channel_width" android:layout_height="wrap_content" android:minHeight="50.0dip" android:alpha="0.8" android:paddingHorizontal="4.0dip">
+		<studio.scillarium.ottnavigator.ui.views.ChannelIconView android:layout_gravity="center_vertical" android:id="@id/channel_icon_view" android:layout_width="@dimen/list_icon_width_grid" android:layout_height="@dimen/list_icon_height" />
+		<studio.scillarium.ottnavigator.ui.views.OutlineTextView android:textSize="?font_normal" android:textColor="?fg_normal" android:ellipsize="end" android:gravity="center_vertical" android:layout_gravity="center_vertical" android:id="@id/channel_title" android:paddingLeft="@dimen/padding_tiny" android:paddingRight="@dimen/padding_tiny" android:layout_width="fill_parent" android:layout_height="wrap_content" android:textScaleX="0.9" android:lines="2" android:includeFontPadding="false" android:fontFamily="sans-serif-condensed" android:layout_marginStart="@dimen/list_icon_width_grid" android:layout_marginEnd="10.0dip" android:paddingHorizontal="@dimen/padding_tiny" />
+		<studio.scillarium.ottnavigator.ui.views.StackedIconView android:layout_gravity="end|center" android:orientation="horizontal" android:id="@id/indicators_channel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:alpha="0.5" />
+	</FrameLayout>
+	<LinearLayout android:layout_gravity="center_vertical" android:orientation="horizontal" android:id="@id/channel_epg_elements" android:layout_width="fill_parent" android:layout_height="wrap_content" android:alpha="0.9" android:layout_marginStart="@dimen/tv_guide_channel_width" />
+</FrameLayout>

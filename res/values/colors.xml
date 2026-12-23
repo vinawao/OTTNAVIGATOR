@@ -1,0 +1,827 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+<color name="abc_decor_view_status_guard">#ff000000</color>
+<color name="abc_decor_view_status_guard_light">#ffffffff</color>
+<color name="abc_search_url_text_normal">#ff7fa87f</color>
+<color name="abc_search_url_text_pressed">@android:color/black</color>
+<color name="abc_search_url_text_selected">@android:color/black</color>
+<color name="accent_material_dark">@color/material_deep_teal_200</color>
+<color name="accent_material_light">@color/material_deep_teal_500</color>
+<color name="al_exo_black_opacity_60">#98000000</color>
+<color name="al_exo_black_opacity_70">#b3000000</color>
+<color name="al_exo_bottom_bar_background">#b0000000</color>
+<color name="al_exo_edit_mode_background_color">#fff4f3f0</color>
+<color name="al_exo_error_message_background_color">#aa000000</color>
+<color name="al_exo_styled_error_message_background">#80808080</color>
+<color name="al_exo_white">#ffffffff</color>
+<color name="al_exo_white_opacity_70">#b3ffffff</color>
+<color name="androidx_core_ripple_material_light">#1f000000</color>
+<color name="androidx_core_secondary_text_default_material_light">#8a000000</color>
+<color name="applovin_sdk_adBadgeTextColor">#ff0a5b17</color>
+<color name="applovin_sdk_adControlbutton_brightBlueColor">#ff1376ff</color>
+<color name="applovin_sdk_brand_color">#ff0583aa</color>
+<color name="applovin_sdk_brand_color_dark">#ff02627f</color>
+<color name="applovin_sdk_checkmarkColor">#ff4cd964</color>
+<color name="applovin_sdk_ctaButtonColor">#ff4285f4</color>
+<color name="applovin_sdk_ctaButtonPressedColor">#ff0059c1</color>
+<color name="applovin_sdk_disclosureButtonColor">#ffc4c4c4</color>
+<color name="applovin_sdk_grayColor">#ff808080</color>
+<color name="applovin_sdk_greenColor">#ff4cd964</color>
+<color name="applovin_sdk_highlightListItemColor">#ffc8c8c8</color>
+<color name="applovin_sdk_highlightTextColor">#ff9f9f9f</color>
+<color name="applovin_sdk_listViewBackground">#ffefeff4</color>
+<color name="applovin_sdk_listViewSectionTextColor">#ff97979b</color>
+<color name="applovin_sdk_starColor">#ffffc922</color>
+<color name="applovin_sdk_switchThumbColor">#fffffefe</color>
+<color name="applovin_sdk_switchTrackDisabledColor">#ffcbcccc</color>
+<color name="applovin_sdk_textColorPrimary">@android:color/white</color>
+<color name="applovin_sdk_textColorPrimaryDark">@android:color/black</color>
+<color name="applovin_sdk_textColorSecondaryDark">@android:color/darker_gray</color>
+<color name="applovin_sdk_warningColor">#ffffcc00</color>
+<color name="applovin_sdk_xmarkColor">#ffff3b30</color>
+<color name="background_floating_material_dark">@color/material_grey_800</color>
+<color name="background_floating_material_light">@android:color/white</color>
+<color name="background_material_dark">@color/material_grey_850</color>
+<color name="background_material_light">@color/material_grey_50</color>
+<color name="black">#ff000000</color>
+<color name="bright_foreground_disabled_material_dark">#80ffffff</color>
+<color name="bright_foreground_disabled_material_light">#80000000</color>
+<color name="bright_foreground_inverse_material_dark">@color/bright_foreground_material_light</color>
+<color name="bright_foreground_inverse_material_light">@color/bright_foreground_material_dark</color>
+<color name="bright_foreground_material_dark">@android:color/white</color>
+<color name="bright_foreground_material_light">@android:color/black</color>
+<color name="browser_actions_bg_grey">#fff5f5f5</color>
+<color name="browser_actions_divider_color">#1e000000</color>
+<color name="browser_actions_text_color">#de000000</color>
+<color name="browser_actions_title_color">#ff646464</color>
+<color name="button_material_dark">#ff5a595b</color>
+<color name="button_material_light">#ffd6d7d7</color>
+<color name="call_notification_answer_color">#ff1d873b</color>
+<color name="call_notification_decline_color">#ffd93025</color>
+<color name="cardview_dark_background">#ff424242</color>
+<color name="cardview_light_background">#ffffffff</color>
+<color name="cardview_shadow_end_color">#03000000</color>
+<color name="cardview_shadow_start_color">#37000000</color>
+<color name="cast_expanded_controller_ad_break_marker_color">#fffec92f</color>
+<color name="cast_expanded_controller_ad_container_white_stripe_color">#1affffff</color>
+<color name="cast_expanded_controller_ad_in_progress_text_color">#ffffffff</color>
+<color name="cast_expanded_controller_ad_label_background_color">#fffec92f</color>
+<color name="cast_expanded_controller_ad_label_text_color">#ffffffff</color>
+<color name="cast_expanded_controller_background_color">#ff000000</color>
+<color name="cast_expanded_controller_live_indicator_color">#ffd0021b</color>
+<color name="cast_expanded_controller_loading_indicator_color">#ffffffff</color>
+<color name="cast_expanded_controller_progress_text_color">#e5ffffff</color>
+<color name="cast_expanded_controller_seek_bar_progress_background_tint_color">#46ffffff</color>
+<color name="cast_expanded_controller_text_color">#ffffffff</color>
+<color name="cast_intro_overlay_background_color">#cc000000</color>
+<color name="cast_intro_overlay_button_background_color">#bb33b5e5</color>
+<color name="cast_libraries_material_featurehighlight_outer_highlight_default_color">#ff2196f3</color>
+<color name="cast_libraries_material_featurehighlight_text_body_color">#ffffffff</color>
+<color name="cast_libraries_material_featurehighlight_text_header_color">#ffffffff</color>
+<color name="cast_mini_controller_loading_indicator_color">#ff000000</color>
+<color name="cast_seekbar_progress_thumb_color">#ffd0021b</color>
+<color name="cast_seekbar_secondary_progress_color">#a6ffffff</color>
+<color name="cast_seekbar_tooltip_background_color">#e6616161</color>
+<color name="cast_seekbar_unseekable_progress_color">#4dffffff</color>
+<color name="common_google_signin_btn_text_dark_default">@android:color/white</color>
+<color name="common_google_signin_btn_text_dark_disabled">#1f000000</color>
+<color name="common_google_signin_btn_text_dark_focused">@android:color/black</color>
+<color name="common_google_signin_btn_text_dark_pressed">@android:color/white</color>
+<color name="common_google_signin_btn_text_light_default">#90000000</color>
+<color name="common_google_signin_btn_text_light_disabled">#1f000000</color>
+<color name="common_google_signin_btn_text_light_focused">#90000000</color>
+<color name="common_google_signin_btn_text_light_pressed">#de000000</color>
+<color name="default_icon_bg">#ff37474f</color>
+<color name="design_bottom_navigation_shadow_color">#14000000</color>
+<color name="design_dark_default_color_background">#ff121212</color>
+<color name="design_dark_default_color_error">#ffcf6679</color>
+<color name="design_dark_default_color_on_background">#ffffffff</color>
+<color name="design_dark_default_color_on_error">#ff000000</color>
+<color name="design_dark_default_color_on_primary">#ff000000</color>
+<color name="design_dark_default_color_on_secondary">#ff000000</color>
+<color name="design_dark_default_color_on_surface">#ffffffff</color>
+<color name="design_dark_default_color_primary">#ffba86fc</color>
+<color name="design_dark_default_color_primary_dark">#ff000000</color>
+<color name="design_dark_default_color_primary_variant">#ff3700b3</color>
+<color name="design_dark_default_color_secondary">#ff03dac6</color>
+<color name="design_dark_default_color_secondary_variant">#ff03dac6</color>
+<color name="design_dark_default_color_surface">#ff121212</color>
+<color name="design_default_color_background">#ffffffff</color>
+<color name="design_default_color_error">#ffb00020</color>
+<color name="design_default_color_on_background">#ff000000</color>
+<color name="design_default_color_on_error">#ffffffff</color>
+<color name="design_default_color_on_primary">#ffffffff</color>
+<color name="design_default_color_on_secondary">#ff000000</color>
+<color name="design_default_color_on_surface">#ff000000</color>
+<color name="design_default_color_primary">#ff6200ee</color>
+<color name="design_default_color_primary_dark">#ff3700b3</color>
+<color name="design_default_color_primary_variant">#ff3700b3</color>
+<color name="design_default_color_secondary">#ff03dac6</color>
+<color name="design_default_color_secondary_variant">#ff018786</color>
+<color name="design_default_color_surface">#ffffffff</color>
+<color name="design_fab_shadow_end_color">@android:color/transparent</color>
+<color name="design_fab_shadow_mid_color">#14000000</color>
+<color name="design_fab_shadow_start_color">#44000000</color>
+<color name="design_fab_stroke_end_inner_color">#0a000000</color>
+<color name="design_fab_stroke_end_outer_color">#0f000000</color>
+<color name="design_fab_stroke_top_inner_color">#1affffff</color>
+<color name="design_fab_stroke_top_outer_color">#2effffff</color>
+<color name="design_snackbar_background_color">#ff323232</color>
+<color name="dialog_bg_overlay">#88444444</color>
+<color name="emui_accent">#ff0a59f7</color>
+<color name="emui_color_bg">#ffffffff</color>
+<color name="error_color_material_dark">#ffff7043</color>
+<color name="error_color_material_light">#ffff5722</color>
+<color name="exo_black_opacity_60">#98000000</color>
+<color name="exo_black_opacity_70">#b3000000</color>
+<color name="exo_bottom_bar_background">#b0000000</color>
+<color name="exo_edit_mode_background_color">#fff4f3f0</color>
+<color name="exo_error_message_background_color">#aa000000</color>
+<color name="exo_styled_error_message_background">#80808080</color>
+<color name="exo_white">#ffffffff</color>
+<color name="exo_white_opacity_70">#b3ffffff</color>
+<color name="foreground_material_dark">@android:color/white</color>
+<color name="foreground_material_light">@android:color/black</color>
+<color name="haid_landing_app_down_pre_scan_bg">#0d000000</color>
+<color name="haid_masking_bg">#80000000</color>
+<color name="hiad_05_percent_black">#0d000000</color>
+<color name="hiad_0_percent_black">#00000000</color>
+<color name="hiad_10_percent_black">#19000000</color>
+<color name="hiad_10_percent_white">#19ffffff</color>
+<color name="hiad_20_percent_black">#33000000</color>
+<color name="hiad_30_percent_black">#4c000000</color>
+<color name="hiad_30_percent_white">#4cffffff</color>
+<color name="hiad_40_percent_black">#66000000</color>
+<color name="hiad_40_percent_white">#66ffffff</color>
+<color name="hiad_50_percent_black">#80000000</color>
+<color name="hiad_50_percent_black_tv">#7f000000</color>
+<color name="hiad_50_percent_white">#7fffffff</color>
+<color name="hiad_60_percent_black">#99000000</color>
+<color name="hiad_62_percent_black">#9e000000</color>
+<color name="hiad_70_percent_black">#b2000000</color>
+<color name="hiad_80_percent_black">#cc000000</color>
+<color name="hiad_80_percent_white">#ccffffff</color>
+<color name="hiad_90_percent_black">#e5000000</color>
+<color name="hiad_90_percent_white">#e5ffffff</color>
+<color name="hiad_90_percent_white_tv">#e5ffffff</color>
+<color name="hiad_90_white">#e5ffffff</color>
+<color name="hiad_activie_app_desc_color">#99000000</color>
+<color name="hiad_ad_source_background_color">#334d4d4d</color>
+<color name="hiad_ad_source_color">#e5ffffff</color>
+<color name="hiad_app_allow_install_dialog_bg">#d9ffffff</color>
+<color name="hiad_app_allow_install_dialog_btn_bg">#ff0a59f7</color>
+<color name="hiad_app_allow_install_text_color">#e5000000</color>
+<color name="hiad_app_down_installing_bg">#0d000000</color>
+<color name="hiad_app_down_installing_bg_hm">#330a59f7</color>
+<color name="hiad_app_down_installing_stroke">#0d000000</color>
+<color name="hiad_app_down_installing_text">#ff005bba</color>
+<color name="hiad_app_down_installing_text_icon">#ff005bba</color>
+<color name="hiad_app_down_processing_backgroud">#00000000</color>
+<color name="hiad_app_down_processing_progress">#33007dff</color>
+<color name="hiad_app_down_processing_text">#ff000000</color>
+<color name="hiad_app_down_processing_text_icon">#ff000000</color>
+<color name="hiad_app_down_white">#b3ffffff</color>
+<color name="hiad_app_text_color">#ff1a1a1a</color>
+<color name="hiad_app_text_color_half">#ff000000</color>
+<color name="hiad_black">#ff000000</color>
+<color name="hiad_black_text_color">#ff000000</color>
+<color name="hiad_button">#00000000</color>
+<color name="hiad_button_pressed">#1a000000</color>
+<color name="hiad_cancel_text_color">#ff0a59f7</color>
+<color name="hiad_circle_fill">#4c000000</color>
+<color name="hiad_circle_inner">#ffffffff</color>
+<color name="hiad_circle_outer">#ffff7500</color>
+<color name="hiad_circle_text">#ffffffff</color>
+<color name="hiad_color_bg">#ffffffff</color>
+<color name="hiad_color_clickeffic">#13000000</color>
+<color name="hiad_color_list_divider">#33000000</color>
+<color name="hiad_color_subheader_divider">#08000000</color>
+<color name="hiad_color_text_primary">#e6000000</color>
+<color name="hiad_color_text_secondary">#99000000</color>
+<color name="hiad_continue_play_btn_text">@color/hiad_emui_white</color>
+<color name="hiad_dark_mode_tag_color">#ff007dff</color>
+<color name="hiad_dialog_gray_10">#ff191919</color>
+<color name="hiad_down_btn_installing">#610a59f7</color>
+<color name="hiad_down_btn_normal">#ff0a59f7</color>
+<color name="hiad_down_btn_pressing_color">#1a000000</color>
+<color name="hiad_down_btn_process">#ff0a59f7</color>
+<color name="hiad_down_normal_bg">#0d000000</color>
+<color name="hiad_down_normal_bg_hm">#ff0a59f7</color>
+<color name="hiad_down_normal_bg_press">#1a000000</color>
+<color name="hiad_down_normal_bg_press_hm">#ff005bba</color>
+<color name="hiad_down_normal_stroke">#0d000000</color>
+<color name="hiad_down_normal_text">#ff005bba</color>
+<color name="hiad_down_normal_text_icon">#ff005bba</color>
+<color name="hiad_download_button">#ff0a59f7</color>
+<color name="hiad_download_button_pressed">#ff0950de</color>
+<color name="hiad_emui_8_btn_color">#ff007dff</color>
+<color name="hiad_emui_accent">#ff0a59f7</color>
+<color name="hiad_emui_appbar_title">#e5000000</color>
+<color name="hiad_emui_black">#ff000000</color>
+<color name="hiad_emui_button">#0d000000</color>
+<color name="hiad_emui_button_pressed">#ffe5e5e5</color>
+<color name="hiad_emui_color_1">#ff3f56ea</color>
+<color name="hiad_emui_color_2">#ff00aaee</color>
+<color name="hiad_emui_color_subbg">#fff1f3f5</color>
+<color name="hiad_emui_gray_2">#801a1a1a</color>
+<color name="hiad_emui_white">#ffffffff</color>
+<color name="hiad_endcard_default_bg">#ffffffff</color>
+<color name="hiad_endcard_desc_color">#99000000</color>
+<color name="hiad_endcard_text_color">#ff000000</color>
+<color name="hiad_feedback_0_percent_black">#00000000</color>
+<color name="hiad_feedback_10_percent_black">#19000000</color>
+<color name="hiad_feedback_60_percent_black">#99000000</color>
+<color name="hiad_feedback_item_normal">#0c000000</color>
+<color name="hiad_feedback_item_pressed">#19000000</color>
+<color name="hiad_feedback_mask">#33000000</color>
+<color name="hiad_feedback_right_arrow">#32000000</color>
+<color name="hiad_feedback_row_pressed">#19000000</color>
+<color name="hiad_feedback_text">#e6000000</color>
+<color name="hiad_feedback_view_bg">#ffffffff</color>
+<color name="hiad_font">#ffffffff</color>
+<color name="hiad_functional_blue">#ff007dff</color>
+<color name="hiad_functional_blue_disable">#61007dff</color>
+<color name="hiad_install_success_card_color">#fefefefe</color>
+<color name="hiad_install_success_desc_color">#9918181a</color>
+<color name="hiad_install_success_optimize_button_bg_color">#ff0a59f7</color>
+<color name="hiad_install_success_optimize_button_close">#ff000000</color>
+<color name="hiad_install_success_optimize_button_color">#ffffffff</color>
+<color name="hiad_install_success_optimize_card_color">#fefefefe</color>
+<color name="hiad_install_success_optimize_title_color">#ff000000</color>
+<color name="hiad_install_success_title_color">#ff000000</color>
+<color name="hiad_landing_app_down_normal_bg">#ff007dff</color>
+<color name="hiad_landing_app_down_normal_bg_hm">#ff0a59f7</color>
+<color name="hiad_landing_app_down_normal_bg_pressed">#ff005bba</color>
+<color name="hiad_landing_app_down_normal_bg_pressed_hm">#ff005bba</color>
+<color name="hiad_landing_details_btn_bg">#fff1f3f5</color>
+<color name="hiad_linked_app_down_installing_bg">#61007dff</color>
+<color name="hiad_mute_buttto_bg">#00ffffff</color>
+<color name="hiad_open_btn_normal_bg">#0d000000</color>
+<color name="hiad_open_btn_pressed_bg">#ffe5e5e5</color>
+<color name="hiad_opendevice_arrow">#ff000000</color>
+<color name="hiad_popup_default_bg">#d8ffffff</color>
+<color name="hiad_popup_text_color">#e5000000</color>
+<color name="hiad_popup_version_color">#99000000</color>
+<color name="hiad_seekbar_thumb_edge_color">#08000000</color>
+<color name="hiad_source_shadow_color">#4c000000</color>
+<color name="hiad_switch_close">#ffe5e5e5</color>
+<color name="hiad_switch_close_hm">#ff000000</color>
+<color name="hiad_switch_open">#ff007dff</color>
+<color name="hiad_switch_open_lock">#61007dff</color>
+<color name="hiad_template_color_bg">#fff1f3f5</color>
+<color name="hiad_text_color_ad_hiden">#4c000000</color>
+<color name="hiad_transparent">#00ffffff</color>
+<color name="hiad_trial_play_btn_normal">#ff0a59f7</color>
+<color name="hiad_trial_play_btn_pressed">#ff2144d3</color>
+<color name="hiad_video_buffer_progress_end">#ff0d9ffb</color>
+<color name="hiad_video_buffer_progress_start">#000d9ffb</color>
+<color name="hiad_video_progress_bg">#26ffffff</color>
+<color name="hiad_video_progress_blue">#ff0d9ffb</color>
+<color name="hiad_video_progress_blue_hm">#ff0a59f7</color>
+<color name="hiad_video_progress_buffer">#330d9ffb</color>
+<color name="hiad_white">#ffffffff</color>
+<color name="hiad_whythisad_btn_fb_bg_normal_color">#0d000000</color>
+<color name="hiad_whythisad_btn_fb_bg_special_color">#33007dff</color>
+<color name="hiad_whythisad_btn_fb_text_color">#e5000000</color>
+<color name="hiad_whythisad_btn_hide_text_color">#ccffffff</color>
+<color name="hiad_whythisad_btn_why_text_color">#ff0a59f7</color>
+<color name="hiad_whythisad_normal_bg">#ff0a59f7</color>
+<color name="hiad_whythisad_normal_bg_pressed">#ff005bba</color>
+<color name="hiad_whythisad_root_bg">#00ffffff</color>
+<color name="highlighted_text_material_dark">#6680cbc4</color>
+<color name="highlighted_text_material_light">#66009688</color>
+<color name="lb_action_text_color">#ffeeeeee</color>
+<color name="lb_background_protection">#99000000</color>
+<color name="lb_basic_card_bg_color">#ff263238</color>
+<color name="lb_basic_card_content_text_color">#b3eeeeee</color>
+<color name="lb_basic_card_info_bg_color">#ff37474f</color>
+<color name="lb_basic_card_title_text_color">#ffeeeeee</color>
+<color name="lb_browse_header_color">#ffffffff</color>
+<color name="lb_browse_header_description_color">#aaffffff</color>
+<color name="lb_browse_title_color">#ffeeeeee</color>
+<color name="lb_control_button_color">#66eeeeee</color>
+<color name="lb_control_button_text">#ffeeeeee</color>
+<color name="lb_default_brand_color">#ff37474f</color>
+<color name="lb_default_brand_color_dark">#ff263238</color>
+<color name="lb_default_search_color">#ff86c739</color>
+<color name="lb_default_search_icon_color">#ffffffff</color>
+<color name="lb_details_description_body_color">#b2eeeeee</color>
+<color name="lb_details_description_color">#ffeeeeee</color>
+<color name="lb_details_overview_bg_color">#ff1b1b1b</color>
+<color name="lb_error_background_color_opaque">#ff262626</color>
+<color name="lb_error_background_color_translucent">#e6000000</color>
+<color name="lb_error_message">#80eeeeee</color>
+<color name="lb_grey">#ff888888</color>
+<color name="lb_guidedactions_background">#ff111111</color>
+<color name="lb_guidedactions_background_dark">#ff080808</color>
+<color name="lb_guidedactions_item_unselected_text_color">#fff1f1f1</color>
+<color name="lb_list_item_unselected_text_color">#fff1f1f1</color>
+<color name="lb_media_background_color">#ff384248</color>
+<color name="lb_page_indicator_arrow_background">#ffeeeeee</color>
+<color name="lb_page_indicator_arrow_shadow">#4c000000</color>
+<color name="lb_page_indicator_dot">#ff014269</color>
+<color name="lb_playback_background_progress_color">#19ffffff</color>
+<color name="lb_playback_controls_background_dark">#c0000000</color>
+<color name="lb_playback_controls_background_light">#80000000</color>
+<color name="lb_playback_controls_time_text_color">#b2eeeeee</color>
+<color name="lb_playback_icon_highlight_no_theme">#ff40c4ff</color>
+<color name="lb_playback_media_row_highlight_color">#1affffff</color>
+<color name="lb_playback_media_row_separator_highlight_color">#1affffff</color>
+<color name="lb_playback_now_playing_bar_color">#ffeeeeee</color>
+<color name="lb_playback_progress_color_no_theme">#ff40c4ff</color>
+<color name="lb_playback_progress_secondary_color_no_theme">#ffd3d3d3</color>
+<color name="lb_playback_secondary_progress_color">#33ffffff</color>
+<color name="lb_search_bar_hint">#ff888888</color>
+<color name="lb_search_bar_hint_speech_mode">#66222222</color>
+<color name="lb_search_bar_text">#80eeeeee</color>
+<color name="lb_search_bar_text_speech_mode">#ff444444</color>
+<color name="lb_search_plate_hint_text_color">#ffcccccc</color>
+<color name="lb_speech_orb_not_recording">#ffcccccc</color>
+<color name="lb_speech_orb_not_recording_icon">#ff555555</color>
+<color name="lb_speech_orb_not_recording_pulsed">#ffeeeeee</color>
+<color name="lb_speech_orb_recording">#ffff4343</color>
+<color name="lb_tv_white">#ffcccccc</color>
+<color name="lb_view_dim_mask_color">#ff000000</color>
+<color name="loading_image_color">#fff3f3f3</color>
+<color name="m3_ref_palette_error10">#ff410e0b</color>
+<color name="m3_ref_palette_error100">#ffffffff</color>
+<color name="m3_ref_palette_error20">#ff601410</color>
+<color name="m3_ref_palette_error30">#ff8c1d18</color>
+<color name="m3_ref_palette_error40">#ffb3261e</color>
+<color name="m3_ref_palette_error80">#fff2b8b5</color>
+<color name="m3_ref_palette_error90">#fff9dedc</color>
+<color name="m3_sys_color_dark_error">@color/m3_ref_palette_error80</color>
+<color name="m3_sys_color_dark_error_container">@color/m3_ref_palette_error30</color>
+<color name="m3_sys_color_dark_on_error">@color/m3_ref_palette_error20</color>
+<color name="m3_sys_color_dark_on_error_container">@color/m3_ref_palette_error90</color>
+<color name="m3_sys_color_light_error">@color/m3_ref_palette_error40</color>
+<color name="m3_sys_color_light_error_container">@color/m3_ref_palette_error90</color>
+<color name="m3_sys_color_light_on_error">@color/m3_ref_palette_error100</color>
+<color name="m3_sys_color_light_on_error_container">@color/m3_ref_palette_error10</color>
+<color name="material_blue_grey_800">#ff37474f</color>
+<color name="material_blue_grey_900">#ff263238</color>
+<color name="material_blue_grey_950">#ff21272b</color>
+<color name="material_deep_teal_200">#ff80cbc4</color>
+<color name="material_deep_teal_500">#ff008577</color>
+<color name="material_grey_100">#fff5f5f5</color>
+<color name="material_grey_300">#ffe0e0e0</color>
+<color name="material_grey_50">#fffafafa</color>
+<color name="material_grey_600">#ff757575</color>
+<color name="material_grey_800">#ff424242</color>
+<color name="material_grey_850">#ff303030</color>
+<color name="material_grey_900">#ff212121</color>
+<color name="material_harmonized_color_error">#ffffffff</color>
+<color name="material_harmonized_color_error_container">#ffffffff</color>
+<color name="material_harmonized_color_on_error">#ffffffff</color>
+<color name="material_harmonized_color_on_error_container">#ffffffff</color>
+<color name="material_personalized_color_background">#ffffffff</color>
+<color name="material_personalized_color_control_activated">#ffffffff</color>
+<color name="material_personalized_color_control_highlight">#ffffffff</color>
+<color name="material_personalized_color_control_normal">#ffffffff</color>
+<color name="material_personalized_color_error">#ffffffff</color>
+<color name="material_personalized_color_error_container">#ffffffff</color>
+<color name="material_personalized_color_on_background">#ffffffff</color>
+<color name="material_personalized_color_on_error">#ffffffff</color>
+<color name="material_personalized_color_on_error_container">#ffffffff</color>
+<color name="material_personalized_color_on_primary">#ffffffff</color>
+<color name="material_personalized_color_on_primary_container">#ffffffff</color>
+<color name="material_personalized_color_on_secondary">#ffffffff</color>
+<color name="material_personalized_color_on_secondary_container">#ffffffff</color>
+<color name="material_personalized_color_on_surface">#ffffffff</color>
+<color name="material_personalized_color_on_surface_inverse">#ffffffff</color>
+<color name="material_personalized_color_on_surface_variant">#ffffffff</color>
+<color name="material_personalized_color_on_tertiary">#ffffffff</color>
+<color name="material_personalized_color_on_tertiary_container">#ffffffff</color>
+<color name="material_personalized_color_outline">#ffffffff</color>
+<color name="material_personalized_color_outline_variant">#ffffffff</color>
+<color name="material_personalized_color_primary">#ffffffff</color>
+<color name="material_personalized_color_primary_container">#ffffffff</color>
+<color name="material_personalized_color_primary_inverse">#ffffffff</color>
+<color name="material_personalized_color_secondary">#ffffffff</color>
+<color name="material_personalized_color_secondary_container">#ffffffff</color>
+<color name="material_personalized_color_surface">#ffffffff</color>
+<color name="material_personalized_color_surface_bright">#ffffffff</color>
+<color name="material_personalized_color_surface_container">#ffffffff</color>
+<color name="material_personalized_color_surface_container_high">#ffffffff</color>
+<color name="material_personalized_color_surface_container_highest">#ffffffff</color>
+<color name="material_personalized_color_surface_container_low">#ffffffff</color>
+<color name="material_personalized_color_surface_container_lowest">#ffffffff</color>
+<color name="material_personalized_color_surface_dim">#ffffffff</color>
+<color name="material_personalized_color_surface_inverse">#ffffffff</color>
+<color name="material_personalized_color_surface_variant">#ffffffff</color>
+<color name="material_personalized_color_tertiary">#ffffffff</color>
+<color name="material_personalized_color_tertiary_container">#ffffffff</color>
+<color name="material_personalized_color_text_hint_foreground_inverse">#ffffffff</color>
+<color name="material_personalized_color_text_primary_inverse">#ffffffff</color>
+<color name="material_personalized_color_text_primary_inverse_disable_only">#ffffffff</color>
+<color name="material_personalized_color_text_secondary_and_tertiary_inverse">#ffffffff</color>
+<color name="material_personalized_color_text_secondary_and_tertiary_inverse_disabled">#ffffffff</color>
+<color name="mr_cast_meta_black_scrim">#99000000</color>
+<color name="mr_cast_meta_default_background">#ff25272b</color>
+<color name="mr_cast_meta_default_text_color">#ffffffff</color>
+<color name="mr_cast_progressbar_background_dark">#ff5f6368</color>
+<color name="mr_cast_progressbar_background_light">#ffcbcccd</color>
+<color name="mr_cast_progressbar_progress_and_thumb_dark">#ff5195ea</color>
+<color name="mr_cast_progressbar_progress_and_thumb_light">#ff4285f4</color>
+<color name="mr_cast_route_divider_dark">#803c4043</color>
+<color name="mr_cast_route_divider_light">#1425272b</color>
+<color name="mr_dynamic_dialog_background_dark">#ff000000</color>
+<color name="mr_dynamic_dialog_background_light">#ffffffff</color>
+<color name="mr_dynamic_dialog_header_text_color_dark">#ffbdc1c6</color>
+<color name="mr_dynamic_dialog_header_text_color_light">#ff80868b</color>
+<color name="mr_dynamic_dialog_icon_light">#ff202124</color>
+<color name="mr_dynamic_dialog_route_text_color_dark">#ffffffff</color>
+<color name="mr_dynamic_dialog_route_text_color_light">#ff25272b</color>
+<color name="mtrl_scrim_color">#52000000</color>
+<color name="mtrl_textinput_default_box_stroke_color">#6b000000</color>
+<color name="mtrl_textinput_disabled_color">#1f000000</color>
+<color name="mtrl_textinput_focused_box_stroke_color">#00000000</color>
+<color name="mtrl_textinput_hovered_box_stroke_color">#de000000</color>
+<color name="notification_action_color_filter">@color/androidx_core_secondary_text_default_material_light</color>
+<color name="notification_icon_bg_color">#ff9e9e9e</color>
+<color name="notification_material_background_media_default_color">#ff424242</color>
+<color name="preference_fallback_accent_color">#ff008577</color>
+<color name="primary_dark_material_dark">@android:color/black</color>
+<color name="primary_dark_material_light">@color/material_grey_600</color>
+<color name="primary_material_dark">@color/material_grey_900</color>
+<color name="primary_material_light">@color/material_grey_100</color>
+<color name="primary_text_default_material_dark">#ffffffff</color>
+<color name="primary_text_default_material_light">#de000000</color>
+<color name="primary_text_disabled_material_dark">#4dffffff</color>
+<color name="primary_text_disabled_material_light">#39000000</color>
+<color name="ripple_material_dark">#33ffffff</color>
+<color name="ripple_material_light">#1f000000</color>
+<color name="secondary_text_default_material_dark">#b3ffffff</color>
+<color name="secondary_text_default_material_light">#8a000000</color>
+<color name="secondary_text_disabled_material_dark">#36ffffff</color>
+<color name="secondary_text_disabled_material_light">#24000000</color>
+<color name="switch_thumb_disabled_material_dark">#ff616161</color>
+<color name="switch_thumb_disabled_material_light">#ffbdbdbd</color>
+<color name="switch_thumb_normal_material_dark">#ffbdbdbd</color>
+<color name="switch_thumb_normal_material_light">#fff1f1f1</color>
+<color name="tooltip_background_dark">#e6616161</color>
+<color name="tooltip_background_light">#e6ffffff</color>
+<item type="color" name="dummy_ae_9a">false</item>
+<item type="color" name="dummy_ae_9b">false</item>
+<item type="color" name="dummy_ae_9c">false</item>
+<item type="color" name="dummy_ae_9d">false</item>
+<item type="color" name="dummy_ae_175">false</item>
+<item type="color" name="dummy_ae_176">false</item>
+<item type="color" name="dummy_ae_177">false</item>
+<item type="color" name="dummy_ae_178">false</item>
+<item type="color" name="dummy_ae_179">false</item>
+<item type="color" name="dummy_ae_17a">false</item>
+<item type="color" name="dummy_ae_17b">false</item>
+<item type="color" name="dummy_ae_17c">false</item>
+<item type="color" name="dummy_ae_17d">false</item>
+<item type="color" name="dummy_ae_17e">false</item>
+<item type="color" name="dummy_ae_17f">false</item>
+<item type="color" name="dummy_ae_180">false</item>
+<item type="color" name="dummy_ae_181">false</item>
+<item type="color" name="dummy_ae_182">false</item>
+<item type="color" name="dummy_ae_183">false</item>
+<item type="color" name="dummy_ae_184">false</item>
+<item type="color" name="dummy_ae_185">false</item>
+<item type="color" name="dummy_ae_186">false</item>
+<item type="color" name="dummy_ae_187">false</item>
+<item type="color" name="dummy_ae_188">false</item>
+<item type="color" name="dummy_ae_189">false</item>
+<item type="color" name="dummy_ae_18a">false</item>
+<item type="color" name="dummy_ae_18b">false</item>
+<item type="color" name="dummy_ae_18c">false</item>
+<item type="color" name="dummy_ae_18d">false</item>
+<item type="color" name="dummy_ae_18e">false</item>
+<item type="color" name="dummy_ae_18f">false</item>
+<item type="color" name="dummy_ae_190">false</item>
+<item type="color" name="dummy_ae_191">false</item>
+<item type="color" name="dummy_ae_192">false</item>
+<item type="color" name="dummy_ae_193">false</item>
+<item type="color" name="dummy_ae_194">false</item>
+<item type="color" name="dummy_ae_195">false</item>
+<item type="color" name="dummy_ae_196">false</item>
+<item type="color" name="dummy_ae_197">false</item>
+<item type="color" name="dummy_ae_198">false</item>
+<item type="color" name="dummy_ae_199">false</item>
+<item type="color" name="dummy_ae_19a">false</item>
+<item type="color" name="dummy_ae_19b">false</item>
+<item type="color" name="dummy_ae_19c">false</item>
+<item type="color" name="dummy_ae_19d">false</item>
+<item type="color" name="dummy_ae_19e">false</item>
+<item type="color" name="dummy_ae_19f">false</item>
+<item type="color" name="dummy_ae_1a0">false</item>
+<item type="color" name="dummy_ae_1a1">false</item>
+<item type="color" name="dummy_ae_1a2">false</item>
+<item type="color" name="dummy_ae_1a3">false</item>
+<item type="color" name="dummy_ae_1a4">false</item>
+<item type="color" name="dummy_ae_1a5">false</item>
+<item type="color" name="dummy_ae_1a6">false</item>
+<item type="color" name="dummy_ae_1a7">false</item>
+<item type="color" name="dummy_ae_1a8">false</item>
+<item type="color" name="dummy_ae_1a9">false</item>
+<item type="color" name="dummy_ae_1aa">false</item>
+<item type="color" name="dummy_ae_1ab">false</item>
+<item type="color" name="dummy_ae_1ac">false</item>
+<item type="color" name="dummy_ae_1ad">false</item>
+<item type="color" name="dummy_ae_1ae">false</item>
+<item type="color" name="dummy_ae_1af">false</item>
+<item type="color" name="dummy_ae_1b0">false</item>
+<item type="color" name="dummy_ae_1b1">false</item>
+<item type="color" name="dummy_ae_1b2">false</item>
+<item type="color" name="dummy_ae_1b6">false</item>
+<item type="color" name="dummy_ae_1b7">false</item>
+<item type="color" name="dummy_ae_1b9">false</item>
+<item type="color" name="dummy_ae_1ba">false</item>
+<item type="color" name="dummy_ae_1bc">false</item>
+<item type="color" name="dummy_ae_1bf">false</item>
+<item type="color" name="dummy_ae_1c3">false</item>
+<item type="color" name="dummy_ae_1c5">false</item>
+<item type="color" name="dummy_ae_1c6">false</item>
+<item type="color" name="dummy_ae_1c8">false</item>
+<item type="color" name="dummy_ae_1c9">false</item>
+<item type="color" name="dummy_ae_1ce">false</item>
+<item type="color" name="dummy_ae_1cf">false</item>
+<item type="color" name="dummy_ae_1d1">false</item>
+<item type="color" name="dummy_ae_1d2">false</item>
+<item type="color" name="dummy_ae_1d4">false</item>
+<item type="color" name="dummy_ae_1d7">false</item>
+<item type="color" name="dummy_ae_1db">false</item>
+<item type="color" name="dummy_ae_1dd">false</item>
+<item type="color" name="dummy_ae_1de">false</item>
+<item type="color" name="dummy_ae_1e0">false</item>
+<item type="color" name="dummy_ae_1e1">false</item>
+<item type="color" name="dummy_ae_20a">false</item>
+<item type="color" name="dummy_ae_210">false</item>
+<item type="color" name="dummy_ae_211">false</item>
+<item type="color" name="dummy_ae_212">false</item>
+<item type="color" name="dummy_ae_215">false</item>
+<item type="color" name="dummy_ae_216">false</item>
+<item type="color" name="dummy_ae_217">false</item>
+<item type="color" name="dummy_ae_218">false</item>
+<item type="color" name="dummy_ae_219">false</item>
+<item type="color" name="dummy_ae_21a">false</item>
+<item type="color" name="dummy_ae_21b">false</item>
+<item type="color" name="dummy_ae_21c">false</item>
+<item type="color" name="dummy_ae_21d">false</item>
+<item type="color" name="dummy_ae_21e">false</item>
+<item type="color" name="dummy_ae_21f">false</item>
+<item type="color" name="dummy_ae_220">false</item>
+<item type="color" name="dummy_ae_221">false</item>
+<item type="color" name="dummy_ae_222">false</item>
+<item type="color" name="dummy_ae_223">false</item>
+<item type="color" name="dummy_ae_224">false</item>
+<item type="color" name="dummy_ae_225">false</item>
+<item type="color" name="dummy_ae_226">false</item>
+<item type="color" name="dummy_ae_227">false</item>
+<item type="color" name="dummy_ae_228">false</item>
+<item type="color" name="dummy_ae_229">false</item>
+<item type="color" name="dummy_ae_22a">false</item>
+<item type="color" name="dummy_ae_22b">false</item>
+<item type="color" name="dummy_ae_22c">false</item>
+<item type="color" name="dummy_ae_22d">false</item>
+<item type="color" name="dummy_ae_22e">false</item>
+<item type="color" name="dummy_ae_22f">false</item>
+<item type="color" name="dummy_ae_230">false</item>
+<item type="color" name="dummy_ae_231">false</item>
+<item type="color" name="dummy_ae_232">false</item>
+<item type="color" name="dummy_ae_233">false</item>
+<item type="color" name="dummy_ae_234">false</item>
+<item type="color" name="dummy_ae_235">false</item>
+<item type="color" name="dummy_ae_236">false</item>
+<item type="color" name="dummy_ae_237">false</item>
+<item type="color" name="dummy_ae_238">false</item>
+<item type="color" name="dummy_ae_239">false</item>
+<item type="color" name="dummy_ae_23a">false</item>
+<item type="color" name="dummy_ae_23b">false</item>
+<item type="color" name="dummy_ae_23c">false</item>
+<item type="color" name="dummy_ae_23d">false</item>
+<item type="color" name="dummy_ae_23e">false</item>
+<item type="color" name="dummy_ae_23f">false</item>
+<item type="color" name="dummy_ae_240">false</item>
+<item type="color" name="dummy_ae_241">false</item>
+<item type="color" name="dummy_ae_242">false</item>
+<item type="color" name="dummy_ae_243">false</item>
+<item type="color" name="dummy_ae_244">false</item>
+<item type="color" name="dummy_ae_245">false</item>
+<item type="color" name="dummy_ae_246">false</item>
+<item type="color" name="dummy_ae_247">false</item>
+<item type="color" name="dummy_ae_248">false</item>
+<item type="color" name="dummy_ae_249">false</item>
+<item type="color" name="dummy_ae_24a">false</item>
+<item type="color" name="dummy_ae_24b">false</item>
+<item type="color" name="dummy_ae_24c">false</item>
+<item type="color" name="dummy_ae_24d">false</item>
+<item type="color" name="dummy_ae_24e">false</item>
+<item type="color" name="dummy_ae_24f">false</item>
+<item type="color" name="dummy_ae_250">false</item>
+<item type="color" name="dummy_ae_251">false</item>
+<item type="color" name="dummy_ae_252">false</item>
+<item type="color" name="dummy_ae_253">false</item>
+<item type="color" name="dummy_ae_254">false</item>
+<item type="color" name="dummy_ae_255">false</item>
+<item type="color" name="dummy_ae_256">false</item>
+<item type="color" name="dummy_ae_257">false</item>
+<item type="color" name="dummy_ae_258">false</item>
+<item type="color" name="dummy_ae_259">false</item>
+<item type="color" name="dummy_ae_25a">false</item>
+<item type="color" name="dummy_ae_25b">false</item>
+<item type="color" name="dummy_ae_25c">false</item>
+<item type="color" name="dummy_ae_25d">false</item>
+<item type="color" name="dummy_ae_25e">false</item>
+<item type="color" name="dummy_ae_25f">false</item>
+<item type="color" name="dummy_ae_260">false</item>
+<item type="color" name="dummy_ae_261">false</item>
+<item type="color" name="dummy_ae_262">false</item>
+<item type="color" name="dummy_ae_263">false</item>
+<item type="color" name="dummy_ae_264">false</item>
+<item type="color" name="dummy_ae_265">false</item>
+<item type="color" name="dummy_ae_266">false</item>
+<item type="color" name="dummy_ae_267">false</item>
+<item type="color" name="dummy_ae_268">false</item>
+<item type="color" name="dummy_ae_269">false</item>
+<item type="color" name="dummy_ae_26a">false</item>
+<item type="color" name="dummy_ae_26b">false</item>
+<item type="color" name="dummy_ae_26c">false</item>
+<item type="color" name="dummy_ae_26d">false</item>
+<item type="color" name="dummy_ae_26e">false</item>
+<item type="color" name="dummy_ae_26f">false</item>
+<item type="color" name="dummy_ae_272">false</item>
+<item type="color" name="dummy_ae_273">false</item>
+<item type="color" name="dummy_ae_274">false</item>
+<item type="color" name="dummy_ae_275">false</item>
+<item type="color" name="dummy_ae_278">false</item>
+<item type="color" name="dummy_ae_279">false</item>
+<item type="color" name="dummy_ae_27a">false</item>
+<item type="color" name="dummy_ae_27b">false</item>
+<item type="color" name="dummy_ae_27c">false</item>
+<item type="color" name="dummy_ae_27d">false</item>
+<item type="color" name="dummy_ae_27e">false</item>
+<item type="color" name="dummy_ae_27f">false</item>
+<item type="color" name="dummy_ae_280">false</item>
+<item type="color" name="dummy_ae_281">false</item>
+<item type="color" name="dummy_ae_282">false</item>
+<item type="color" name="dummy_ae_283">false</item>
+<item type="color" name="dummy_ae_284">false</item>
+<item type="color" name="dummy_ae_285">false</item>
+<item type="color" name="dummy_ae_286">false</item>
+<item type="color" name="dummy_ae_287">false</item>
+<item type="color" name="dummy_ae_288">false</item>
+<item type="color" name="dummy_ae_289">false</item>
+<item type="color" name="dummy_ae_28a">false</item>
+<item type="color" name="dummy_ae_28b">false</item>
+<item type="color" name="dummy_ae_28c">false</item>
+<item type="color" name="dummy_ae_28d">false</item>
+<item type="color" name="dummy_ae_28e">false</item>
+<item type="color" name="dummy_ae_28f">false</item>
+<item type="color" name="dummy_ae_290">false</item>
+<item type="color" name="dummy_ae_291">false</item>
+<item type="color" name="dummy_ae_294">false</item>
+<item type="color" name="dummy_ae_295">false</item>
+<item type="color" name="dummy_ae_296">false</item>
+<item type="color" name="dummy_ae_297">false</item>
+<item type="color" name="dummy_ae_29a">false</item>
+<item type="color" name="dummy_ae_29b">false</item>
+<item type="color" name="dummy_ae_29c">false</item>
+<item type="color" name="dummy_ae_29d">false</item>
+<item type="color" name="dummy_ae_29e">false</item>
+<item type="color" name="dummy_ae_29f">false</item>
+<item type="color" name="dummy_ae_2a0">false</item>
+<item type="color" name="dummy_ae_2a1">false</item>
+<item type="color" name="dummy_ae_2a2">false</item>
+<item type="color" name="dummy_ae_2a3">false</item>
+<item type="color" name="dummy_ae_2a4">false</item>
+<item type="color" name="dummy_ae_2a5">false</item>
+<item type="color" name="dummy_ae_2a6">false</item>
+<item type="color" name="dummy_ae_2a7">false</item>
+<item type="color" name="dummy_ae_2a8">false</item>
+<item type="color" name="dummy_ae_2a9">false</item>
+<item type="color" name="dummy_ae_2aa">false</item>
+<item type="color" name="dummy_ae_2ab">false</item>
+<item type="color" name="dummy_ae_2ac">false</item>
+<item type="color" name="dummy_ae_2ad">false</item>
+<item type="color" name="dummy_ae_2ae">false</item>
+<item type="color" name="dummy_ae_2af">false</item>
+<item type="color" name="dummy_ae_2b0">false</item>
+<item type="color" name="dummy_ae_2b1">false</item>
+<item type="color" name="dummy_ae_2b2">false</item>
+<item type="color" name="dummy_ae_2b3">false</item>
+<item type="color" name="dummy_ae_2b6">false</item>
+<item type="color" name="dummy_ae_2b7">false</item>
+<item type="color" name="dummy_ae_2b8">false</item>
+<item type="color" name="dummy_ae_2b9">false</item>
+<item type="color" name="dummy_ae_2bc">false</item>
+<item type="color" name="dummy_ae_2bd">false</item>
+<item type="color" name="dummy_ae_2be">false</item>
+<item type="color" name="dummy_ae_2bf">false</item>
+<item type="color" name="dummy_ae_2c0">false</item>
+<item type="color" name="dummy_ae_2c1">false</item>
+<item type="color" name="dummy_ae_2c2">false</item>
+<item type="color" name="dummy_ae_2c3">false</item>
+<item type="color" name="dummy_ae_2c4">false</item>
+<item type="color" name="dummy_ae_2c5">false</item>
+<item type="color" name="dummy_ae_2c6">false</item>
+<item type="color" name="dummy_ae_2c7">false</item>
+<item type="color" name="dummy_ae_2c8">false</item>
+<item type="color" name="dummy_ae_2c9">false</item>
+<item type="color" name="dummy_ae_2ca">false</item>
+<item type="color" name="dummy_ae_2cb">false</item>
+<item type="color" name="dummy_ae_2cc">false</item>
+<item type="color" name="dummy_ae_2cd">false</item>
+<item type="color" name="dummy_ae_2ce">false</item>
+<item type="color" name="dummy_ae_2cf">false</item>
+<item type="color" name="dummy_ae_2d0">false</item>
+<item type="color" name="dummy_ae_2d1">false</item>
+<item type="color" name="dummy_ae_2d2">false</item>
+<item type="color" name="dummy_ae_2d3">false</item>
+<item type="color" name="dummy_ae_2d4">false</item>
+<item type="color" name="dummy_ae_2d5">false</item>
+<item type="color" name="dummy_ae_2d6">false</item>
+<item type="color" name="dummy_ae_2d7">false</item>
+<item type="color" name="dummy_ae_2d8">false</item>
+<item type="color" name="dummy_ae_2d9">false</item>
+<item type="color" name="dummy_ae_2da">false</item>
+<item type="color" name="dummy_ae_2db">false</item>
+<item type="color" name="dummy_ae_2dc">false</item>
+<item type="color" name="dummy_ae_2dd">false</item>
+<item type="color" name="dummy_ae_2de">false</item>
+<item type="color" name="dummy_ae_2df">false</item>
+<item type="color" name="dummy_ae_2e0">false</item>
+<item type="color" name="dummy_ae_2e1">false</item>
+<item type="color" name="dummy_ae_2e4">false</item>
+<item type="color" name="dummy_ae_2e5">false</item>
+<item type="color" name="dummy_ae_2e6">false</item>
+<item type="color" name="dummy_ae_2e7">false</item>
+<item type="color" name="dummy_ae_2ea">false</item>
+<item type="color" name="dummy_ae_2eb">false</item>
+<item type="color" name="dummy_ae_2ec">false</item>
+<item type="color" name="dummy_ae_2ed">false</item>
+<item type="color" name="dummy_ae_2ee">false</item>
+<item type="color" name="dummy_ae_2ef">false</item>
+<item type="color" name="dummy_ae_2f0">false</item>
+<item type="color" name="dummy_ae_2f1">false</item>
+<item type="color" name="dummy_ae_2f2">false</item>
+<item type="color" name="dummy_ae_2f3">false</item>
+<item type="color" name="dummy_ae_2f4">false</item>
+<item type="color" name="dummy_ae_2f5">false</item>
+<item type="color" name="dummy_ae_2f6">false</item>
+<item type="color" name="dummy_ae_2f7">false</item>
+<item type="color" name="dummy_ae_2f8">false</item>
+<item type="color" name="dummy_ae_2f9">false</item>
+<item type="color" name="dummy_ae_2fa">false</item>
+<item type="color" name="dummy_ae_2fb">false</item>
+<item type="color" name="dummy_ae_2fc">false</item>
+<item type="color" name="dummy_ae_2fd">false</item>
+<item type="color" name="dummy_ae_2fe">false</item>
+<item type="color" name="dummy_ae_2ff">false</item>
+<item type="color" name="dummy_ae_300">false</item>
+<item type="color" name="dummy_ae_301">false</item>
+<item type="color" name="dummy_ae_302">false</item>
+<item type="color" name="dummy_ae_303">false</item>
+<item type="color" name="dummy_ae_304">false</item>
+<item type="color" name="dummy_ae_305">false</item>
+<item type="color" name="dummy_ae_306">false</item>
+<item type="color" name="dummy_ae_307">false</item>
+<item type="color" name="dummy_ae_308">false</item>
+<item type="color" name="dummy_ae_309">false</item>
+<item type="color" name="dummy_ae_30a">false</item>
+<item type="color" name="dummy_ae_30b">false</item>
+<item type="color" name="dummy_ae_30c">false</item>
+<item type="color" name="dummy_ae_30d">false</item>
+<item type="color" name="dummy_ae_30e">false</item>
+<item type="color" name="dummy_ae_30f">false</item>
+<item type="color" name="dummy_ae_310">false</item>
+<item type="color" name="dummy_ae_311">false</item>
+<item type="color" name="dummy_ae_312">false</item>
+<item type="color" name="dummy_ae_313">false</item>
+<item type="color" name="dummy_ae_314">false</item>
+<item type="color" name="dummy_ae_315">false</item>
+<item type="color" name="dummy_ae_316">false</item>
+<item type="color" name="dummy_ae_317">false</item>
+<item type="color" name="dummy_ae_318">false</item>
+<item type="color" name="dummy_ae_319">false</item>
+<item type="color" name="dummy_ae_31a">false</item>
+<item type="color" name="dummy_ae_31b">false</item>
+<item type="color" name="dummy_ae_31c">false</item>
+<item type="color" name="dummy_ae_31d">false</item>
+<item type="color" name="dummy_ae_31e">false</item>
+<item type="color" name="dummy_ae_31f">false</item>
+<item type="color" name="dummy_ae_320">false</item>
+<item type="color" name="dummy_ae_321">false</item>
+<item type="color" name="dummy_ae_322">false</item>
+<item type="color" name="dummy_ae_323">false</item>
+<item type="color" name="dummy_ae_324">false</item>
+<item type="color" name="dummy_ae_325">false</item>
+<item type="color" name="dummy_ae_326">false</item>
+<item type="color" name="dummy_ae_327">false</item>
+<item type="color" name="dummy_ae_3d9">false</item>
+<item type="color" name="dummy_ae_3e2">false</item>
+<item type="color" name="dummy_ae_3e4">false</item>
+<item type="color" name="dummy_ae_3f8">false</item>
+<item type="color" name="dummy_ae_3f9">false</item>
+<item type="color" name="dummy_ae_405">false</item>
+<item type="color" name="dummy_ae_406">false</item>
+<item type="color" name="dummy_ae_407">false</item>
+<item type="color" name="dummy_ae_408">false</item>
+<item type="color" name="dummy_ae_409">false</item>
+<item type="color" name="dummy_ae_40b">false</item>
+<item type="color" name="dummy_ae_411">false</item>
+</resources>
